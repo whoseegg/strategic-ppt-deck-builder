@@ -3,7 +3,7 @@ name: build-strategic-ppt-decks
 description: "Design Korean strategic presentations, proposals, IR, product pitches and business reports by generating complete slides with GPT Image, including Korean typography, imagery, diagrams and layout. Use for 전략형 PPT, 제안서, 장표 디자인 시안 4종, 이미지 장표, 이미지 PDF, or turning approved slide images into a visually faithful PPTX with editable text. Supports planning, staged approval, autonomous delivery and optional report-style proposals."
 ---
 
-# 전략형 PPT 통합 제작
+# 전략형 PPT 통합 제작 V2 (2026-12-15)
 
 **GPT 이미지 생성으로 글자까지 완성한 장표 한 장 한 장이 디자인 원본이며 최종 납품물이다.** 기획과 문구를 정한 뒤 16:9 화면 전체를 생성한다. 사용자가 이미지만 받거나 곧바로 PDF를 써도 완성도가 유지되어야 한다. PowerPoint 변환은 승인한 이미지를 활용하는 별도 선택이다.
 
@@ -36,3 +36,9 @@ description: "Design Korean strategic presentations, proposals, IR, product pitc
 - **이미지** 또는 **이미지 PDF**만으로 완결할 수 있다. PDF는 승인한 이미지를 한 장씩 원래 비율과 순서 그대로 묶는다. 이 경로에서는 PPTX를 만들지 않는다. 생성 도구에 필요한 프롬프트·경로 안내는 대화에서 처리하고 납품 이미지나 PDF 안에는 넣지 않는다.
 - **PPTX**나 편집 가능한 파워포인트를 요청한 경우에만 전체 이미지 확정 후 [텍스트 복원](references/editable-pptx-rules.md)에 따라 시각 요소를 보존하고 글자만 편집 가능하게 복원한다. PPTX와 PDF를 함께 요청하면 PDF는 승인 이미지에서 직접 만든다.
 - 이미지를 생성하지 못하면 원인과 완료 범위를 알리고 기획 및 문구 확정 등 가능한 부분을 진행한다. 사용자가 동의하지 않은 다른 제작 방식으로 전환하거나 지시문을 이미지 완성본으로 보고하지 않는다.
+
+## 스킬 버전 관리
+
+[전략형 PPT 통합 제작 V1 (2026-08-26)](https://github.com/whoseegg/strategic-ppt-deck-builder/tree/0fc1db7e8dc828911095621f952fa168c8fdf9ff)은 시안 4종 비교와 텍스트 중심 복원을 기본으로 정하기 전의 기준판이다.
+
+스킬의 새 버전을 배포할 때마다 직전 번호를 1씩 올리고 해당 버전을 만든 한국 날짜를 쓴다. 이 문서의 첫 제목과 `agents/openai.yaml`의 `interface.display_name`에 같은 이름을 `전략형 PPT 통합 제작 V번호 (YYYY-MM-DD)` 형식으로 표시한다. 호출 이름과 폴더명은 `build-strategic-ppt-decks`로 유지한다. 스킬 버전과 날짜는 제작하는 장표에 넣지 않는다.
