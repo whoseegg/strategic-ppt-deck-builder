@@ -1,96 +1,34 @@
-# Quality checklist
+# 이미지 중심 품질 검수
 
-## Contents
+기획 단계에서는 1~3의 해당 항목을, 디자인 선택 때에는 실제 시안별로 2~4를, 최종본에는 해당되는 다섯 단계를 적용한다. 문제점을 발견하면 고치고 원본과 다시 대조한다. 제작자가 먼저 해결할 수 있는 결함을 사용자에게 디자인 선택으로 떠넘기지 않는다.
 
-1. Five-pass review
-2. Page-level image gate
-3. PPTX gate
-4. Final delivery gate
+## 1. 설득 흐름
 
-## 1. Five-pass review
+제목만 읽어도 판단할 일과 근거가 이어지는지 확인한다. 같은 결론을 반복하거나 한 장에 여러 요청이 섞이면 내용을 정리한다. 발표 자료라면 시간 배분을, 단독 회람용이라면 맥락과 조건이 화면에 충분히 남았는지 본다.
 
-### Pass 1: Narrative
+## 2. 이미지 안의 문구와 근거
 
-- Decision objective is clear
-- Story moves logically toward the requested action
-- Every page has one role and one takeaway
-- Adjacent pages do not duplicate the same message
-- Opening and closing are connected
+- 확정 원고와 실제 이미지의 한글을 줄마다 맞춰 본다. 받침, 띄어쓰기, 유사 글자, 이름, 중복 문구, 슬라이드 번호, 주석과 생성기가 임의로 덧붙인 영문을 확인한다.
+- 금액의 자리수와 쉼표, 단위, 소수점, 부호, 기준일, 분모와 출처를 확인한다. 변화율을 재계산하고 표·설명·그래픽이 같은 관계를 말하는지 대조한다. 도표의 축, 길이, 연결 순서가 실제 수치나 구조를 왜곡하지 않는지 본다.
+- 예상·목표·실측·제안이 구분되는가? 비용에 어떤 조건이 포함되었는가? 적용 예상 이미지를 설치 실적으로 읽을 위험이 있는가? 정확한 실물, 로고·인증·공문·도면과 생성된 부분을 구분한다.
 
-### Pass 2: Content
+## 3. 읽히는 크기와 정보량
 
-- Copy is concise and in the approved Korean style
-- Claims are connected to evidence
-- Numbers, units, dates, organizations, names, and sources are consistent
-- Estimates, assumptions, and targets are labeled
-- No fabricated official proof
-- No periods in slide lines
-- No em dashes
-- No unnecessary narrative endings
+같은 배율의 작은 화면에서 처음 보는 대상이 무엇인지 확인한다. 본문 장표가 모두 대형 헤드라인 포스터로 보이는지, 시선이 장식에 먼저 가는지 본다. 원본 크기에서 제목 대비, 가독성, 줄바꿈, 한 단어만 남은 줄, 잘린 글자와 출처를 확인한다. 글자가 너무 작거나 흐리면 원고와 구도부터 다시 검토한다. PDF에서 볼 수 있을지를 기준으로 판단한다.
 
-### Pass 3: Timing and density
+## 4. 시안 선택과 전체 이미지 완성
 
-- Total speaking time fits the available time
-- Every page can be explained within its allocation
-- No page requires paragraph reading
-- Charts and diagrams allow sufficient interpretation time
-- Low-value content is removed
+- 네 방향이 같은 핵심 문구와 근거를 담는가? 실제 차이가 색 외에 구도, 읽는 순서, 사진의 시점, 그래픽 표현에도 있는가? 해당 프로젝트에서만 통할 디테일이 있는가? E안이 필요한 경우 실제 보고형 시안이 준비됐는가?
+- 원본과 대조해 제품 외형·사용 자세·재질·반사·설치 조건, 라벨이 가리키는 부위와 수를 확인한다. 부자연스러운 광택, 복제한 배경, 의미 없는 선·기호·낡은 스톡 이미지가 있으면 [해당 부분을 수정](image-direction.md)한다.
+- 전체 장표는 승인한 기준 이미지와 대조하고 여러 장씩 나란히 본다. 화면 비율, 제목 기준선, 글꼴 인상, 이미지 내 여백, 강조색의 역할, 로고·출처·번호가 이어지는지 살핀다. 한 장을 고치면 그 장의 다른 글자와 앞뒤 장의 관계도 확인한다.
+- 해결되지 않은 숫자나 오탈자, 제품 왜곡, 글자 잘림, 식별되지 않는 증빙, 틀린 도표가 남으면 그 페이지를 검수 완료로 표시하지 않는다. 재생성해도 해결되지 않으면 해당 페이지와 남은 문제를 알려 정확히 어떤 부분이 미완성인지 구분한다.
 
-### Pass 4: Design and editability
+## 5. 요청한 형식으로 전달
 
-- Deck-wide visual system is consistent
-- Hierarchy is understandable within three seconds
-- Logos, faces, products, and evidence retain fidelity
-- Essential content remains inside safe margins
-- Page layers can be reconstructed in PPTX
-- Native objects are used wherever practical
+**이미지만 요청**. 승인 원본을 번호 순으로 전달한다. 썸네일, 비교용 시안 번호, 탈락한 장표, 내부 검수 글이 포함되지 않았는지 확인한다.
 
-### Pass 5: Render
+**이미지 PDF 요청**. PDF 제작 도구와 설치된 PDF 스킬의 적용 가능한 지침을 따른다. 원본 이미지 한 장을 PDF 한 페이지에 배치한다. 원래 종횡비와 선명도를 유지하고 자르기, 재조판, 추가 테두리, 불필요한 재압축이나 해상도 축소를 피한다. PDF를 다시 열고 페이지 수, 순서, 크기, 모든 장의 경계와 작은 한글·숫자를 승인 원본과 대조한다. 글자를 검색하거나 편집할 수 있는 파일이라고 안내하지 않는다.
 
-- Every slide image and PPTX-rendered slide has been inspected
-- Korean characters render correctly
-- Text does not overflow or clip
-- Images are not stretched or unintentionally cropped
-- No object overlaps or edge collisions
-- Page order, page numbers, source notes, and slide count are correct
+**편집형 PPTX 요청**. [복원 절차](editable-pptx-rules.md)에 따라 배경의 원래 글자 잔상, 편집 가능한 한글과 수치, 시각적 차이를 실제로 확인한다. 노트, 숨은 페이지, 포함된 원본 자료가 공개 범위를 넘지 않는지 점검한다.
 
-Repair and recheck defects before moving to the next pass.
-
-## 2. Page-level image gate
-
-- One page, one message
-- Title states the conclusion
-- Evidence supports the title
-- Visual form expresses the actual relationship
-- Text remains legible at presentation size
-- Korean text and figures match the approved specification
-- Logo and source-asset fidelity is preserved
-- Header, footer, source, and page number match the deck system
-- Titles and subtitles use the `Pretendard ExtraBold` appearance
-- All other text uses regular `Pretendard` without synthetic bold
-- Horizontal 16:9 ratio confirmed
-
-## 3. PPTX gate
-
-- All titles and body copy are editable text
-- Structural shapes and simple diagrams are native objects
-- Tables and charts are native when source data is available
-- Logos are separate image objects
-- Complex visuals are separate movable image objects
-- No full-slide image is the only editable object unless explicitly requested
-- Common coordinates and styles are consistent
-- Titles and subtitles use `Pretendard ExtraBold` with the PowerPoint Bold property disabled
-- All other text uses `Pretendard` with the PowerPoint Bold property disabled
-- PPTX OOXML inspection confirms no text property uses `b="1"` or `b="true"`
-- Every exported slide renders successfully
-- Overflow test passes
-- Full-size inspection completed for every page
-
-## 4. Final delivery gate
-
-- Requested image pages are ordered correctly
-- PPTX opens and renders
-- Optional PDF matches the final page order
-- Deliverable filenames are clear
-- Editable and rasterized elements are disclosed accurately
-- Final handoff is concise
+요청한 형식만 전달한다. 검증한 범위와 남은 제한을 구분한다. 사용자에게 이미지나 실제 파일을 보이지 않고 완성되었다고 보고하지 않는다.

@@ -1,132 +1,29 @@
-# Editable PPTX reconstruction rules
+# 승인된 이미지를 텍스트 편집형 PPTX로 복원
 
-## Contents
+사용자가 PPTX를 요청한 경우에만 적용한다. 기준은 사용자가 고른 최종 장표 이미지다. 원본 디자인의 시각적 일치와 텍스트 편집성을 함께 확인한다. 기본 편집 범위는 장표에 작성한 글자와 숫자다. 이미 승인된 이미지가 있으면 디자인 선택부터 다시 시작하지 않는다.
 
-1. Reconstruction objective
-2. Object mapping
-3. Common slide system
-4. Typography implementation
-5. Hybrid-image rules
-6. Authoring workflow
-7. Verification and handoff
+## 1. 원본과 문구를 확보한다
 
-## 1. Reconstruction objective
+- 각 장의 이미지 원본과 순서, 확정 문구, 로고·증빙·제품 원본을 확인한다. 승인된 이미지는 그대로 두고 작업용 사본을 사용한다. OCR은 대조를 돕는 용도다. 기획 원문과 승인된 이미지 사이에 중요한 수치 차이가 있으면 임의로 확정하지 않는다.
+- 위치별로 제목, 설명, 그래프와 도표의 라벨·수치, 표 본문, 주석과 출처, 쪽 번호를 기록한다. 원문 자체가 중요한 증빙·스크린샷 내부의 글자와 로고 글자는 그림에 보존한다.
+- 원본 화면 크기와 비교한 텍스트의 좌상단, 너비, 높이, 기준선, 줄 수, 글자 높이, 굵기, 색상과 정렬을 기록한다. 제목이 작고 여백이 넓은 설계를 공통 마스터 크기에 맞춰 변형하지 않는다.
 
-Recreate the approved slide images as a highly editable PPTX while preserving visual fidelity, hierarchy, and presentation legibility.
+## 2. 승인 이미지에서 그래픽을 분리한다
 
-Use the slide images as visual references. Do not place each full slide image as the only object unless the user explicitly requests a flattened deck.
+1. 텍스트와 떨어져 있는 사진·삽화·도표 등은 승인 이미지에서 원래 모양으로 분리하거나 정확히 일치하는 고해상도 원본을 사용한다. 사진, 질감, 선, 입체감과 도표 모양을 살린다. 각 요소를 분리할 때는 중요한 픽셀이나 그림자가 잘리지 않게 한다.
+2. 글자가 복잡한 그래픽이나 배경 위에 놓여 있다면 승인 이미지를 편집 대상으로 지정하고 GPT 이미지 편집으로 장표에 작성한 글자만 지운다. 원래 도형과 연결선, 사진과 여백이 유지되는지 반드시 원본과 비교한다. 연결된 그림을 여러 개로 나누면 손상되는 경우에는 글자를 제거한 연속 이미지로 유지한다.
+3. 예시 지시문을 해당 장에 맞게 작성한다. “승인된 원본의 크기, 구도, 그림, 선과 제품의 모든 디테일을 유지해 줘. [위치]의 ‘[문구]’만 지우고 뒤의 종이 질감이 이어지게 해 줘. 원본 제품의 인쇄와 로고는 유지해 줘. 새 문자나 다른 도형을 그리지 마.”
+4. 글자 테두리, 흐릿한 잔상, 잘린 라벨, 배경 속 중복 숫자를 확인한다. 흰 상자로 덮거나 기존 글자가 든 전체 장표 위에 동일 문구를 얹는 방식을 피한다. 원본에서 보이지 않는 영역은 완전히 복원된다고 보장할 수 없다. 그림과 증빙의 의미를 해칠 위험이 있는 부분은 원본을 유지하고 편집 제한을 밝힌다.
+5. 그래픽의 선이나 색을 바꾸는 PPT 기본 도형·표·차트 재제작은 기본 절차에서 제외한다. 사용자가 도표 데이터까지 편집할 수 있도록 별도로 요청한 경우에만 정확한 원자료에 따라 해당 부분을 복원하고 외형 변화를 확인한다.
 
-## 2. Object mapping
+## 3. 원래 위치에 실제 텍스트를 놓는다
 
-Rebuild as native editable objects:
+PPTX 조립 단계에서 설치된 Presentations 스킬의 적용 가능한 제작·검증 절차를 따른다. 사용자가 글자 편집만 요청한 경우 기존 차트와 표의 그래픽은 보존할 이미지 자산으로 취급한다. 데이터 차트를 새로 제작하는 절차는 해당 요청에 포함되지 않는다. 동일한 종횡비를 유지한다. 가로·세로 좌표는 각각 원본 크기에 대한 비율로 변환한다. 그림부터 원위치에 놓고 텍스트는 원래 줄과 의미 단위의 편집 가능한 텍스트 상자로 만든다. 표 안의 셀별 문구나 차트 라벨도 개별 텍스트로 놓는다. 동일한 숫자가 반복되면 각각의 위치와 의미를 확인한다.
 
-- Titles, subtitles, body copy, labels, footnotes, sources, and page numbers
-- Cards, backgrounds, dividers, badges, emphasis bands, and callout boxes
-- Tables, comparison structures, timelines, roadmaps, matrices, and decision rows
-- Simple process flows, connectors, arrows, circles, icons, and layered architectures
-- Charts when the exact data is available
+글꼴은 승인 이미지와 비슷한 한글 서체와 실제 굵기를 선택한다. 글자 모양의 높이와 기준선을 최종 렌더에서 일치시킨다. 폰트 크기의 pt와 이미지의 px를 일대일로 대응시키지 않는다. 자동 크기 조정, 내부 여백, 행간 때문에 원래 위치가 달라졌는지 검사한다. 대체 글꼴이 필요하면 결과와 차이를 알린다.
 
-Keep as separate image objects when native reconstruction would materially reduce fidelity or require excessive manual redrawing:
+## 4. 차이를 검증한다
 
-- Photographs
-- Generated product or equipment scenes
-- Complex illustrations
-- Detailed screenshots and document evidence
-- Highly detailed infographic artwork without source vectors
-
-Keep supplied logos as separate high-resolution image objects. Never merge them into the slide background.
-
-## 3. Common slide system
-
-Define and reuse:
-
-- Slide size and 16:9 coordinate system
-- Horizontal and vertical safe margins
-- Header line and logo row
-- Title, subtitle, body, caption, source, and page-number coordinates
-- Font family and scale
-- Color tokens
-- Corner radii, strokes, arrow styles, connector styles, and shadow policy
-- Footer and source-note rule
-
-Use the same coordinates for equivalent elements on every page.
-
-Create all pages from one shared set of helper functions or master-like constants when programmatic authoring is used.
-
-## 4. Typography implementation
-
-Use exactly these font faces:
-
-- Slide title and subtitle: `Pretendard ExtraBold`
-- Body copy, labels, tables, charts, captions, sources, footnotes, page numbers, and all other text: `Pretendard`
-
-Never use PowerPoint's built-in Bold property.
-
-- Set every text shape and every rich-text run to `bold: false`, or omit the bold property only when the runtime guarantees that no master, placeholder, or inherited style applies bold
-- Never set `bold: true`
-- Do not use `Pretendard Bold`, `Pretendard SemiBold`, another weight face, font-weight simulation, or synthetic emphasis
-- Create emphasis through font size, color, spacing, alignment, placement, or a separate shape
-- Keep the font face constant inside each text role and do not mix regular and ExtraBold runs inside body paragraphs
-- Use `fontFace: "Pretendard ExtraBold"` with `bold: false` for titles and subtitles in programmatic authoring
-- Use `fontFace: "Pretendard"` with `bold: false` for every other text object in programmatic authoring
-
-Use the approved deck-wide font-size scale. Adjust size rather than weight, but do not reduce body, label, caption, or source text below the approved legibility minimum to fit excessive copy.
-
-Before authoring, verify that both exact font faces are available in the runtime. If either font is unavailable, do not substitute silently; pause and resolve the font installation or obtain the required font asset.
-
-After PPTX export, inspect the OOXML package and reject the file if any text property in slides, layouts, or masters contains built-in bold such as `b="1"` or `b="true"`. Correct the source objects, export again, and repeat the scan.
-
-## 5. Hybrid-image rules
-
-- Crop source slide images outside the PPTX when exact image-crop behavior is unreliable
-- Use tight transparent crops for logos and cutout visuals
-- Keep raster text out of image objects whenever practical
-- Avoid duplicated titles or subtitles inside cropped infographic regions
-- Ensure cropped images do not contain partial labels, borders, callouts, or footer fragments
-- Place complex image objects behind native labels and callouts when editability benefits from separation
-- State the rasterized elements in the final handoff
-
-## 6. Authoring workflow
-
-Use the applicable `Presentations` skill and its supported authoring runtime.
-
-1. Read the presentation-authoring instructions completely
-2. Create the required artifact-operation marker once when instructed
-3. Load all source slide images and original brand assets
-4. Establish the common slide system
-5. Build each slide with native objects and separate images
-6. Add compact source notes or speaker-note sources when required
-7. Export the PPTX
-8. Render every exported slide
-9. Compare the rendered PPTX with the approved slide image
-10. Correct layout, font, crop, overlap, and fidelity issues
-11. Scan the PPTX text properties for prohibited built-in bold attributes
-12. Run the available overflow or presentation tests
-13. Deliver only after all tests pass
-
-Do not use unsupported presentation libraries when the applicable presentation skill mandates a specific toolchain.
-
-## 7. Verification and handoff
-
-Inspect every slide, not only a montage:
-
-- Text presence, Korean font rendering, wrapping, and overflow
-- `Pretendard ExtraBold` applied to every title and subtitle with built-in Bold disabled
-- Regular `Pretendard` applied to every other text element with built-in Bold disabled
-- No prohibited built-in bold attribute in slide, layout, or master text properties
-- Object boundaries, alignment, spacing, and safe margins
-- Logo fidelity and proportions
-- Crop boundaries and unintended duplicate content
-- Connector direction and arrow placement
-- Page numbering and footer consistency
-- Slide count and order
-- File integrity and successful rendering
-
-At delivery, state concisely:
-
-- Total page count
-- Native editable element types
-- Raster image-object element types
-- Verification performed
-
-Do not claim complete editability when complex visuals remain raster images.
+- 모든 장을 원본과 같은 화면 크기로 렌더해 나란히 비교한다. 글자 위치, 줄바꿈, 사진 재단, 선의 연결, 배경 질감, 그래프와 숫자의 관계를 확인한다.
+- 시험본에서 대표 장의 제목과 숫자를 이동하거나 지운다. 아래 그림에서 원래 문구가 드러나면 이미지 정리부터 다시 한다. 문구 변경과 저장 후 재열기를 시험한다.
+- 제출할 본문에는 시험 문구가 남지 않게 한다. 편집 가능한 요소, 그림으로 남은 범위, 원본과 차이가 크거나 검증하지 못한 부분만 짧게 안내한다. 승인 이미지 PDF와 PPTX를 함께 요청했으면 PDF에 PPTX를 다시 렌더해 쓰지 않는다.

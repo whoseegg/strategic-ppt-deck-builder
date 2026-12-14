@@ -1,197 +1,49 @@
-# Planning workflow
+# 기획과 한국어 카피
 
-## Contents
+## 전략을 정하는 순서
 
-1. Intake and source analysis
-2. Strategic brief
-3. Pagination
-4. Page specification
-5. Presentation-time control
-6. Planning quality gate
-7. Review and approval gates
+먼저 이 자료를 보고 누가 무엇을 결정할지 한 문장으로 쓴다. 발표·질의응답 시간, 전체 쪽수 제한, 심사 양식, 사용 장소, 발표 후 단독 회람 여부를 확인한다. 이미 받은 자료에서 판단할 수 있는 내용은 직접 채운다. 결과를 크게 바꾸는 미정 사항만 질문한다.
 
-## 1. Intake and source analysis
+| 쓰임 | 청중이 먼저 알고 싶은 것 | 근거를 배치하는 순서 예시 |
+|---|---|---|
+| 고객 제안 | 우리 시설에 도입하면 무엇이 달라지는가 | 현재 비용과 불편, 적용 조건, 제안 제품, 비용 차이, 현장 근거, 계약 판단 |
+| 투자 유치 | 왜 이 팀이 지금 성장할 수 있는가 | 고객과 반복 수요, 검증된 실적, 단위 수익성, 성장 제약과 자금 용도 |
+| 정부 과제 | 어떤 목표를 어떤 방법으로 확인했는가 | 심사 항목과 배점, 약속한 기준, 시험 조건과 결과, 남은 차이와 대응 |
+| 경영회의 | 오늘 어떤 결정을 내려야 하는가 | 권고안, 대안별 손익과 위험, 결정 시점, 책임자와 다음 조치 |
 
-Review every supplied source before planning the slide sequence.
+위 순서는 시작점이다. 발주처가 지정한 양식과 평가 순서를 우선한다. 발표용은 한 장에 한 가지 판단을 말로 따라갈 수 있게 하고, 회람용은 처음 읽는 사람에게 필요한 전제와 단위를 본문에 남긴다. 근거가 긴 경우 부록으로 연결한다.
 
-- Identify the proposal owner, audience, decision-maker, and desired action
-- Record the presentation setting, time limit, page limit, format, and deadline
-- Extract verified facts, dates, numbers, units, organizations, names, product terms, and source locations
-- Classify each claim as supplied fact, verified fact, assumption, estimate, proposal, or target
-- Identify assets that must remain exact, including logos, faces, products, documents, certificates, seals, screenshots, and charts
-- Detect missing evidence, contradictions, duplicated arguments, and unsupported conclusions
+## 자료와 주장 대조
 
-Do not ask for information that can be inferred safely. Ask one focused question only when the answer would materially change the deck.
+- 문서, 표, 사진, 로고, 기존 장표를 검토한다. 핵심 주장마다 출처 위치, 기준일, 대상·분모, 단위, 사실의 상태, 사용 가능한 원본을 연결한다. 내부 메모와 외부 공유 가능한 근거를 구분한다. 숨겨진 슬라이드, 발표자 노트, 차트의 원본 데이터에도 같은 공개 범위를 적용한다.
+- 실측, 회사 보고, 계산 결과, 예상, 목표, 제안을 구분한다. 가장 최근에 편집한 보고서의 기준일과 실제 측정일이 다를 수 있다. 승인된 계획, 변경 공문, 시험 결과와 요약본 사이의 차이를 기록한다. 시안의 샘플 수치나 생성 이미지를 실적으로 사용하지 않는다.
+- 고객 편익은 총절감액과 비용 차감 후 금액을 나누어 본다. 기간·사용빈도·단가·부가세·상환 조건 중 결과를 바꾸는 것을 표시한다. 합계와 비율은 반올림 전 수치로 계산하고 표와 제목에서 같은 기준으로 표시한다.
+- 예를 들어 작동 횟수를 기록하는 센서에서는 한 건이 실제 작동 한 번에 해당하는지 확인한다. 절감량 추산에는 기준 기기의 회당 사용량과 교체 후 사용량의 차이가 필요하다. 추정치가 실측치로 읽히거나 실증 제안이 설치 완료로 읽히면 제목부터 고친다.
+- 누락 자료 요청은 대화에서 `필요 자료 / 사용 위치와 목적 / 원본 형식과 해상도`로 정리한다. 확인이 필요한 핵심 주장은 근거가 있는 범위로 좁힌다. 사용자 확인용 초안에는 영향받는 수치와 확인 항목을 분명히 표시한다. 외부 배포본에서는 미결 사항을 숨기거나 임의 값으로 메우지 않는다.
 
-## 2. Strategic brief
+## 페이지 구성과 세부 기획
 
-Use this compact structure when the user requests planning review:
+페이지 맵은 `쪽 / 역할 / 실제 제목 초안 / 핵심 근거와 출처 / 배치와 이미지 / 필요 자료 / 시간`으로 작성한다. 표지를 포함한 총 쪽수와 발표시간 합계를 명시한다. 발표 시간에는 도입과 장표 전환을 포함한다. 질의응답 시간이 따로 주어지면 별도 표시하고, 포함 여부가 불분명하면 발표와 질의응답에 각각 몇 분을 배정했는지 가정을 밝힌다. 회람 전용에는 읽는 순서와 찾아보기 쉬운 구조가 더 중요하다.
 
-- 발표 목적
-- 핵심 대상
-- 최종 의사결정
-- 현재 문제
-- 제안 가치
-- 설득 전략
-- 전체 스토리라인
-- 필수 근거
-- 주요 가정
-- 필요한 추가 소스
+제목만 순서대로 읽어 결정에 이르는 흐름을 점검한다. 같은 근거로 같은 결론을 반복한 장은 합친다. 다른 판단을 요구하는 내용은 따로 둔다. 긴 설명이 필요한 표에는 더 많은 시간을 배정하고 시간을 넘기면 장표와 문구를 줄인다.
 
-Write every field in compact Korean bullets without periods.
+각 장의 설계는 다음 항목 중 필요한 것만 작성한다.
 
-## 3. Pagination
+- 한 가지 질문과 답, 다음 장이 필요한 이유
+- 실제 제목과 선택적 부제, 표·그래프의 단위와 기준, 해석에 필요한 짧은 본문
+- 제일 먼저 보일 대상, 읽는 순서, 화면의 무게중심, 시각 자료의 역할과 글자가 놓일 여백
+- 최종 이미지에 들어갈 텍스트 원문 전체와 수치, 도표 데이터, 짧은 출처와 상세 근거 위치, 참조할 실제 제품·브랜드 자료
+- 발화 시간과 발표자가 짚을 근거. 재사용할 소재와 변경 가능한 요소
 
-Design the page map around strategic jobs, not source-document chapters.
+## 비교용 장표를 고르는 법
 
-Recommended narrative pattern:
+여러 장에 걸쳐 반복될 난점을 담은 장을 고른다. 예를 들어 제품의 특징, 적용 조건, 근거 수치가 함께 있는 장이면 사진과 작은 글자의 균형을 동시에 시험할 수 있다. 표지 디자인만 요청하면 표지가 기준이다. 근거가 많은 보고서는 가장 중요한 비교 장표를 먼저 고른다.
 
-1. Cover and proposal identity
-2. Executive decision or agenda
-3. Context and why now
-4. Core problem or gap
-5. Solution concept
-6. Operating or technical model
-7. Evidence and differentiated value
-8. Data, economics, or verification logic
-9. Implementation and governance
-10. Roadmap, roles, and decision request
+공통 원고에는 실제 표시할 텍스트만 읽는 순서로 적는다. 출처·단위·한정어까지 네 안에 동일하게 넣는다. 이미지에 인쇄하지 않을 연출 메모는 별도로 둔다. 글자가 빽빽해질 때에는 시안 제작 전에 문구를 압축하거나 장을 나눈다. 중요한 조건을 생략하면 다른 주장처럼 읽히는지 확인한다.
 
-Adapt the sequence to the actual decision. Do not force every deck into ten sections.
+## 제목과 본문을 쓰는 방식
 
-Use this page-map format:
-
-`페이지 번호 | 페이지 역할 | 메인 메시지 | 핵심 근거 | 권장 시각화 | 필요 소스 | 발표시간`
-
-Verify that every page has:
-
-- One strategic job
-- One retained takeaway
-- A clear transition from the previous page
-- A necessary contribution to the final decision
-
-Merge or delete pages that fail these tests.
-
-## 4. Page specification
-
-Use only the fields that add value:
-
-- 페이지 역할
-- 핵심 결론
-- 메인 카피
-- 서브 카피
-- 콘텐츠 구조
-- 시각화 구조
-- 핵심 수치·근거
-- 필요 이미지·증빙
-- 출처 표기
-- PPTX 레이어 구조
-- 생성 시 주의사항
-
-Keep page copy concise enough to remain legible in a 16:9 slide image.
-
-Plan each page as reconstructable layers:
-
-1. Background
-2. Structural shapes
-3. Visual assets
-4. Charts or diagrams
-5. Text
-6. Footer and source note
-
-## 5. Presentation-time control
-
-- Establish the total speaking-time budget before locking pagination
-- Reserve time for opening, transitions, closing, and expected questions when needed
-- Assign a target time to every page
-- Give more time to diagrams and evidence that require interpretation
-- Shorten copy, simplify visuals, merge pages, or remove low-value pages when the total is excessive
-- Recalculate after every material change to page order or page count
-
-Treat excessive speaking time as a structural defect, not a delivery-speed problem.
-
-## 6. Planning quality gate
-
-Before production, verify:
-
-- Audience and decision objective are explicit
-- Narrative sequence leads to the requested action
-- Every page has one message
-- Adjacent pages do not repeat the same role
-- Claims are connected to evidence
-- Assumptions and estimates are labeled
-- Page count fits the presentation time
-- Page copy is image-ready and concise
-- Required exact assets are identified
-- Missing-source requests are precise
-- Every page can be reconstructed as editable layers
-
-## 7. Review and approval gates
-
-Use the following checkpoints in review-gated mode:
-
-### Gate 1: Strategic direction
-
-Present:
-
-- 발표 목적
-- 핵심 대상
-- 최종 의사결정
-- 핵심 문제
-- 제안 가치
-- 설득 전략
-- 전체 스토리라인
-- 필수 근거와 주요 가정
-
-Ask one decision question with these choices:
-
-- 승인 후 페이지네이션 진행
-- 부분 수정 후 재검토
-- 전략 구조 재설계
-
-### Gate 2: Pagination
-
-Present the complete page map and total speaking-time estimate.
-
-Ask one decision question with these choices:
-
-- 승인 후 페이지별 세부 기획 진행
-- 페이지 추가·삭제 후 재검토
-- 순서와 설득 흐름 재구성
-
-### Gate 3: Visual style
-
-Before full slide-image generation, present three to four style directions. Pair one cover and one representative content-page concept in each direction when possible.
-
-Include:
-
-- 컬러 팔레트
-- 한글 폰트와 위계
-- 헤더·푸터·페이지 번호
-- 로고 배치
-- 도표·아이콘·인포그래픽 언어
-- 예상 청중 인상
-
-Ask the user to select one direction or request a partial adjustment.
-
-### Gate 4: Pilot slides
-
-Generate two to three representative pages using the selected style:
-
-- 표지
-- 핵심 인포그래픽 장표
-- 복합 도표·아키텍처 장표
-
-Ask whether to expand the selected system, adjust it, or replace it.
-
-### Gate 5: Full slide images
-
-After full-deck image generation and correction, present the ordered images and a concise QA summary.
-
-Ask whether to:
-
-- Approve all images and start editable PPTX reconstruction
-- Revise specified pages
-- Apply a deck-wide refinement and recheck
-
-Treat a standalone `진행` as approval of the current gate only. Skip the remaining gates only after an explicit request for autonomous or uninterrupted completion.
+- 주제 소개는 간결하게, 분석은 자료가 뒷받침하는 결론으로, 요청은 상대가 할 수 있는 행동으로 쓴다. 짧은 명사구와 자연스러운 한국어 문장 모두 허용한다. 제목·부제·소제목의 끝 마침표를 생략하고 본문 완성문에는 자연스럽게 문장부호를 쓴다.
+- 예를 들어 제목은 “조명 100대 교체 시 연간 전력비 300만원 절감 예상”, 부제는 “연 4,000시간 점등, 전력 단가 150원/kWh 가정”으로 쓸 수 있다. 제목은 결과를, 부제는 해석에 필요한 조건을 맡는다. 조건이 표에 충분히 보이면 부제를 생략한다.
+- 짧은 결론을 모든 장의 하단에 한 번 더 쓰지 않는다. 추상적인 명사 나열, 상투적인 광고 문구, 문장을 대신하는 화살표를 덜어낸다. 관계도에는 방향과 흐름이 의미가 있을 때 연결선을 사용한다. 공식 명칭, 직접 인용, 법정 문구는 정확히 유지한다.
+- 1줄 제목을 우선한다. 긴 기관명이나 비교 조건은 부제나 표 머리로 옮긴다. 예상·목표와 같은 중요한 한정어는 관련 숫자 가까이에 남긴다.

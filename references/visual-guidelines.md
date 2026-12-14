@@ -1,120 +1,43 @@
-# Visual guidelines
+# 전체 장표를 이미지로 디자인하는 기준
 
-## Contents
+## 선택할 가치가 있는 네 안
 
-1. Deck-wide system
-2. Typography system
-3. Page anatomy
-4. Visualization selection
-5. Asset fidelity
-6. Image-generation workflow
-7. Post-generation inspection
+네 안에 동일한 대표 장표와 확정 원고를 넣는다. 제목과 본문, 그래픽, 숫자, 출처까지 한 화면에 보이는 완성 원본을 각각 만든다. 네 가지는 서로 다른 시각적 가설이다. 예를 들어 같은 설비 도입안을 보고 청중이 먼저 살필 대상이 현장인지, 제품인지, 운영 방식인지, 비용 차이인지에 따라 구성을 다르게 해 본다.
 
-## 1. Deck-wide system
+| 방향의 예 | 첫 시선과 이어지는 읽기 | 화면을 구체화하는 판단 |
+|---|---|---|
+| A. 현장 중심 | 실제 사용 공간에서 적용 위치를 찾고 그 주변의 설명을 읽는다 | 시선 높이와 공간 깊이를 정한다. 현장의 벽, 바닥, 빈 면을 글자 자리로 쓴다 |
+| B. 제품 중심 | 제품의 한 가지 물성이 크게 보이고 가까운 설명이 그 의미를 짚는다 | 실물 근접 사진과 정밀한 편집 디자인을 결합한다. 가장자리 질감과 빛이 닿는 면까지 지정한다 |
+| C. 원리 중심 | 한 장의 설명 그림을 따라 작동 전후의 관계를 이해한다 | 공개된 자료로 설명 가능한 범위와 그릴 수 없는 내부 구조를 구분한다. 부위 가까이에 라벨을 넣는다 |
+| D. 비교 중심 | 변화량이나 두 조건의 차이가 먼저 보이고 아래에서 전제를 확인한다 | 같은 시점의 두 장면, 공통 기준에 놓인 수치, 정교한 활자 대비처럼 비교 자체를 주제로 삼는다 |
 
-Define one visual system before generating the first page:
+이 조합은 예시다. 주제가 서비스나 정책이라면 사용자의 행동, 공간의 변화, 정책 전후, 의사결정의 근거 등 그 사안에 맞게 다시 정한다. 네 안의 주제가 같아도 첫 시선·구도·이미지 표현·정보 배열 중 최소 두 가지는 실제로 달라야 한다. 색이나 배경만 갈아 끼운 시안은 교체한다.
 
-- Canvas and safe margins
-- Header, subtitle, footer, source note, page number, and logo coordinates
-- Typography family, title scale, subtitle scale, body scale, caption scale, and number emphasis
-- Background, primary text, structural, accent, risk, and neutral colors
-- Grid, column widths, spacing increments, corner radii, stroke weights, icon family, and shadow policy
-- Photograph, screenshot, product render, and diagram treatment
+- A~D는 각각 독립적인 생성 요청으로 만든다. 모델에 네 장을 한 이미지 안에 그려 달라고 하지 않는다. 한 방향의 결과를 다른 방향의 스타일 원본으로 재사용하지 않는다. 공통 제품·브랜드 원본은 공유한다.
+- 시안을 보여주기 전에 [검수표](quality-checklist.md)를 적용한다. 첫눈에 드러나는 오탈자·과장된 제목·손상된 제품이 있으면 먼저 고친다. 단순한 색상 변주나 소스가 낡아 보이는 안을 숫자를 채우려고 포함하지 않는다.
+- 선택을 요청할 때 검수한 같은 크기의 원본 네 장을 순서대로 보여준다. 안 번호와 짧은 설명은 장표 바깥에 둔다. 작게 모아 보더라도 각 안을 원본으로 열 수 있게 한다. 한 안을 추천하고, 어떤 정보가 잘 보이며 무엇이 약한지 짧게 설명한다. 한 안의 구도와 다른 안의 이미지가 더 좋다면 조합한 새 시안을 먼저 확인한다.
 
-Carry these values forward unchanged unless a deliberate section-divider variation is required.
+## 제목이 장표를 압도하지 않게 하는 방법
 
-## 2. Typography system
+- 본문 장표는 핵심 사진, 비교 또는 결과가 먼저 읽히도록 한다. 제목은 보통 한 줄의 단정한 중간 굵기 한글 고딕으로 둔다. 제목의 한글 글자 한 개가 보이는 높이는 화면 높이의 약 3.5~4.5%를 출발점으로 삼는다. 1080px 높이에서 대략 38~49px다. 한 줄이 5%를 넘기거나 본문 글자보다 두 배 가까이 커 보이면 과대한지 다시 본다. 제목 영역 전체 높이와 실제 글자 높이를 구분한다.
+- 이것은 결과 이미지를 눈으로 비교하기 위한 기준이다. 생성기에 pt나 특정 폰트 적용을 지시한 것만으로 정확한 서체나 크기를 보장하지 않는다. 한글·숫자·영문이 자연스럽게 이어지는 Pretendard 계열의 인상, 본문보다 한 단계만 강한 제목, 보통 굵기의 본문을 기준으로 삼는다. 부제는 꼭 필요한 조건만 담는다.
+- 제목이 길어지면 중복 문구를 덜어낸다. 뜻을 잘라야 한다면 두 줄을 써도 된다. 단위를 숫자에 붙여 읽히게 하고 마지막 줄에 한 단어만 남기지 않는다. 표지·간지·핵심 수치에는 메시지에 맞는 다른 크기를 허용한다. 대문자 영문 장식과 두꺼운 제목 띠를 자동으로 붙이지 않는다.
+- 사방 약 5% 안쪽에 중요한 글자를 놓고, 출처와 번호는 끝에 밀리지 않게 배치한다. 이미지는 가장자리까지 이어질 수 있다. 모서리나 가운데에 기계적으로 정렬하기보다 피사체와 글이 함께 만드는 빈 공간을 살핀다. 어두운 배경에서 작은 한글이 뭉치지 않는지 확인한다.
 
-Use only these two text font faces across the deck:
+## 오빠두 강의에서 활용할 원칙과 별도 보고형 E안
 
-- Slide title and subtitle: `Pretendard ExtraBold`
-- Body copy, section labels, tables, chart labels, callouts, captions, source notes, footnotes, page numbers, and every other text element: `Pretendard`
+[오빠두엑셀·윤춘근의 직장인 PPT 디자인 강의](https://www.oppadu.com/lesson/직장인-ppt-디자인-비범한츈/)에 정리된 서체·이미지·색상 원칙을 다음처럼 응용한다. 아래 E안의 운영 조건은 이 스킬의 선택 규칙이다.
 
-Do not use `Pretendard Bold`, `Pretendard SemiBold`, another weight variant, synthetic bold, or an application's built-in Bold control.
+**모든 시안에 적용**. 문장을 짧게 정리하고 한글 글줄과 숫자의 자간을 실제 화면에서 본다. 대표 이미지가 필요한 경우 그 페이지의 주제를 말해 주는 한 컷을 우선한다. 사진의 분위기, 해상도, 색의 강도, 문구를 놓을 여백이 함께 맞아야 한다. 브랜드, 소재, 현장 사진에서 색을 고른다. 원색이 글과 경쟁하면 바탕을 차분하게 정리한다.
 
-Build hierarchy through font size, color, spacing, alignment, and placement instead of additional font weights.
+**보고형 E안이 필요한 경우**
 
-Use this default size system and adjust within the range only when content density or presentation distance requires it:
+1. A~D를 모두 거절하면 지적한 공통 원인을 반영해 E안을 새로 만든다. 사용자가 종료하거나 다른 방향을 지정하면 그 요청을 따른다.
+2. 승인 안건, 예산·경제성, 비교 수치나 심사 기준을 짧은 시간에 읽어야 해서 이 방식이 더 낫다고 판단하면 근거를 한 문장으로 설명하고 네 안과 별도로 E안을 제시한다.
+3. 사용자가 오빠두 방식이나 정돈된 실무 보고형을 요청하면 실제 시안을 만든다. 그 방식만 요청하면 E안에 집중한다. 이미 보여준 E안이 있으면 같은 안을 반복하지 않는다.
 
-- Cover title: 34 to 44 pt
-- Slide title: 26 to 32 pt
-- Subtitle: 17 to 21 pt
-- Key number: 28 to 40 pt
-- Body copy: 14 to 18 pt
-- Labels and table text: 12 to 15 pt
-- Captions and source notes: 8 to 11 pt
-- Page number: 9 to 12 pt
+E안도 확정 원고 전체를 넣은 16:9 생성 이미지다. 배경에 약 60%, 본문과 주요 시각 자료에 30%, 강조에 10% 정도의 비중을 두는 강의의 6:3:1 원칙을 출발점으로 삼는다. 면적을 강제하지 않는다. 한글을 고르게 읽을 수 있는 한 계열 서체와 좁고 명확한 강조 범위를 쓴다. 사진이 도움이 되면 한 컷과 자연스러운 여백을, 결론이 수치라면 같은 기준에 맞춘 비교와 직접 표기를 우선한다. 단계별 검토에서는 사용자 선택 전까지 이 방식을 전체에 적용하지 않는다. 자율 진행에서는 다른 안과 같은 기준으로 비교하고 가장 적합한 방향을 선택한다.
 
-Keep equivalent elements at the same size throughout the deck. Do not shrink one page below the approved minimum to accommodate excessive copy; shorten or restructure the content instead.
+## 선택 후 일관성
 
-For generated slide images, explicitly request the approved typeface appearance and reject synthetic-bold or mixed-weight results. Treat the editable PPTX typography as the exact implementation of the font rule.
-
-## 3. Page anatomy
-
-Preferred structure:
-
-- Top: section label, title, and optional subtitle
-- Center: one dominant visual relationship
-- Support: two to five evidence blocks, labels, or callouts
-- Bottom: implication, decision line, evidence caption, source note, and page number
-
-Keep essential content at least 5 percent from every edge. Keep footer content at least 3 percent above the bottom and inside the horizontal safe margin.
-
-Avoid repeating five equal rounded cards when the ideas have a different relationship.
-
-## 4. Visualization selection
-
-Choose by relationship:
-
-- Sequence or operating model: process flow or layered architecture
-- Before and after: two-column contrast with a visible transition
-- Performance or market: one primary chart plus two or three takeaways
-- Roadmap: phases, deliverables, gates, and outcomes
-- Product or service: hero visual with callouts and benefit mapping
-- Roles or governance: responsibility chain or RACI-like structure
-- Evidence: real document, screenshot, certification, contract, customer signal, or quantified validation
-- Decision request: limited options, required approvals, and the immediate next step
-- System boundary: input → processing → output architecture
-- Portfolio or multi-use value: hub-and-spoke map
-
-Use exact charts for exact data. Do not use generative imagery for precise numeric charts or diagrams that must remain accurate.
-
-## 5. Asset fidelity
-
-- Preserve supplied brand marks without recoloring, redrawing, stretching, or adding effects
-- Preserve real faces, body proportions, product forms, document evidence, seals, and screenshots when fidelity is requested
-- Use high-resolution originals when available
-- Keep logos and evidence assets as separate elements for later PPTX reconstruction
-- Do not fabricate official proof
-- Use labeled placeholders for missing evidence
-
-## 6. Image-generation workflow
-
-For every page:
-
-1. Load the approved page specification
-2. Reuse the deck-wide visual system
-3. Confirm required exact assets
-4. Generate one horizontal 16:9 slide image
-5. Inspect the actual output
-6. Correct defects
-7. Reinspect before accepting the page
-
-For corrections, modify only the requested elements unless broader rework is necessary to remove a defect.
-
-## 7. Post-generation inspection
-
-Check every generated page at practical presentation size and full resolution:
-
-- Korean glyph corruption, nonsensical characters, missing syllables, duplicated letters, and typos
-- Prohibited periods, narrative endings, and em dashes
-- Titles, labels, numbers, units, names, dates, and source notes against the approved plan
-- Text wrapping, alignment, hierarchy, contrast, and minimum legibility
-- Cropping, edge collisions, overlap, distorted logos, altered faces, and changed product forms
-- Horizontal 16:9 ratio and safe margins
-- Header, footer, page number, source note, logo row, and typography consistency
-- `Pretendard ExtraBold` appearance on titles and subtitles
-- Regular `Pretendard` appearance on every other text element without synthetic bold
-- Visual continuity with the adjacent pages
-
-Correct every detected issue and inspect the corrected image again.
+승인된 원본 이미지에서 제목의 물리적 위치와 크기, 여백, 문단 간격, 사진의 처리, 색 역할, 출처·쪽 번호 위치와 도표 표현을 기록한다. 다음 이미지를 생성할 때 그 원본을 시각 참조로 다시 제공한다. 장마다 바로 전 결과만 이어 쓰면 오차가 쌓이므로 처음 승인본과 비교한다. 공통된 인상과 기준선을 유지하되 본문은 장마다 전달할 관계에 맞춰 새로 디자인한다.

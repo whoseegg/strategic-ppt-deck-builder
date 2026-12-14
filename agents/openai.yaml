@@ -1,14 +1,13 @@
 interface:
-  display_name: 전략형 PPT 통합 제작
-  short_description: 기획부터 이미지와 편집형 PPTX까지 통합 제작
-  default_prompt: Use $build-strategic-ppt-decks to 기획부터 슬라이드 이미지와 편집 가능한 PPTX까지 완성해
-    주세요
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "전략형 PPT 통합 제작"
+  short_description: "GPT로 한글까지 완성한 장표 시안 4종과 이미지 PDF·편집형 PPT 제작"
+  default_prompt: "$build-strategic-ppt-decks 스킬로 자료를 기획하고 검토 후 한글 문구까지 들어간 대표 장표 이미지 4안을 만들어 주세요. 선택한 방향으로 전체 이미지를 완성해 주세요."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
-  - chatgpt
-  - codex
-  - api
-  - atlas
+    - chatgpt
+    - codex
+    - api
+    - atlas
   allow_implicit_invocation: true
