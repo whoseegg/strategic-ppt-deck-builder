@@ -1,9 +1,9 @@
 ---
 name: build-strategic-ppt-decks
-description: "Design Korean strategic presentations, proposals, IR, product pitches and business reports by generating complete slides with GPT Image, including Korean typography, imagery, diagrams and layout. Use for 전략형 PPT, 제안서, 장표 디자인 시안 4종, 이미지 장표, 이미지 PDF, or turning approved slide images into a visually faithful PPTX with editable text. Supports planning, staged approval, autonomous delivery and optional report-style proposals."
+description: "Design Korean strategic presentations, proposals, IR, product pitches and business reports by generating complete slides with GPT Image, including concise Korean copy (개조식), photorealistic images, data visualizations and consistent typography and logos. Use for 전략형 PPT, 제안서, 장표 디자인 시안 4종, 이미지 장표, 이미지 PDF, or turning approved slide images into a visually faithful PPTX with editable text. Supports planning, staged approval, autonomous delivery and optional report-style proposals."
 ---
 
-# 전략형 PPT 통합 제작 V2 (2026-12-15)
+# 전략형 PPT 통합 제작 V3 (2026-12-15)
 
 **GPT 이미지 생성으로 글자까지 완성한 장표 한 장 한 장이 디자인 원본이며 최종 납품물이다.** 기획과 문구를 정한 뒤 16:9 화면 전체를 생성한다. 사용자가 이미지만 받거나 곧바로 PDF를 써도 완성도가 유지되어야 한다. PowerPoint 변환은 승인한 이미지를 활용하는 별도 선택이다.
 
@@ -13,15 +13,23 @@ description: "Design Korean strategic presentations, proposals, IR, product pitc
 - 이미지 시안부터 GPT의 실제 이미지 생성 도구를 사용한다. 설치된 경우 imagegen 스킬의 도구 사용 절차를 따른다. 지정된 경우를 제외하고 POTX, 마스터, 기존 조명 예시, PPT 기본 도형, HTML 등으로 미리 틀을 만든 뒤 사진을 끼우는 방식을 사용하지 않는다.
 - 이미 승인한 이미지가 있으면 그 단계부터 시작한다. 기존 이미지의 PDF 변환은 원본을 모아 출력한다. 편집형 변환은 [텍스트 복원](references/editable-pptx-rules.md)으로 바로 간다. 사용자가 준 문서가 내용의 출처인지, 시각적으로 따를 견본인지 구분한다.
 
+## 전 장 공통 기준
+
+새로 기획·제작·수정하는 장표에는 시안부터 납품까지 다음 기준을 적용한다. 사용자가 지정한 범위와 기존 승인 사항을 우선한다.
+
+- **개조식과 문장 끝 온점 금지**. 제목·본문·표·차트·캡션·주석·출처·마무리까지 짧은 명사구나 행동 항목으로 쓴다. 서술형 어미와 제목을 되풀이하는 하단 문구를 걷어낸다. 소수점·단위·공식 표기와 근거의 한정어를 보존한다.
+- **서체·크기·로고 고정**. [디자인 기준](references/visual-guidelines.md)에서 역할별 글자 크기와 로고 규격을 정한다. 선택한 기준 이미지와 수치를 매번 함께 참조한다. 긴 제목은 줄여 쓰고 글자나 로고 크기를 장마다 바꾸지 않는다.
+- **실사와 시각화 중심**. 기획부터 각 장에서 먼저 보여줄 장면이나 데이터 관계를 정한다. 제품과 현장은 원본을 참조한 실사 사진 표현으로, 비교·비중·일정·과정은 읽을 수 있는 그래픽으로 보여준다. 둘이 같은 판단을 돕는 장에서는 함께 쓴다. 글과 숫자만 나열한 장은 다시 설계한다.
+
 ## 진행 순서
 
 기본은 단계별 검토다. 해당 문서를 실행 전에 읽는다. 아래 **검토** 다섯 곳에서 결과를 먼저 보여주고 한 가지 결정만 묻는다. 전략과 장표 구성이 승인되기 전에 임의의 문구로 디자인을 생성하지 않는다.
 
 1. **전략 검토**. [기획 절차](references/planning-workflow.md)에 따라 청중이 결정할 일, 제안, 핵심 근거, 설득 순서와 부족한 자료를 정리한다.
-2. **페이지 구성 검토**. 전체 페이지별 역할, 실제 제목 초안, 근거, 필요한 원본, 시각화와 예상 시간을 보여준다. 분량과 순서를 확정한다.
+2. **페이지 구성 검토**. 전체 페이지별 역할, 실제 제목 초안, 근거, 필요한 원본, 대표 장면·시각화가 보여줄 관계와 예상 시간을 보여준다. 분량과 순서를 확정한다.
 3. 장표별로 한 가지 결론, 실제로 인쇄할 한글 문구 전부, 수치·단위·출처, 시선 순서와 참조 이미지를 확정한다. [디자인 기준](references/visual-guidelines.md)과 [이미지 프롬프트 및 수정 지침](references/image-direction.md)을 함께 적용한다.
 4. **디자인 방향 검토**. 같은 대표 본문 한 장을 제목·본문·수치까지 포함한 16:9 완성 이미지 **A·B·C·D 네 가지**로 각각 생성한다. 네 개를 검수해 보여주고 하나를 추천한다. 사용자가 고를 때까지 전체 제작을 기다린다. 네 안을 모두 거절했거나, 내용에 실무 보고형이 더 적합하거나, 사용자가 요청하면 같은 내용을 담은 오빠두 강의 기반의 별도 보고형 E안을 실제 이미지로 제시한다. E안은 자동 채택하지 않는다.
-5. **대표 장표 검토**. 선택한 이미지를 참조해 표지와 가장 까다로운 본문을 시험한다. 선택본을 포함해 보통 2~3장이면 충분하다. 사진·텍스트·데이터가 다른 장에서 같은 디자인으로 읽히는지 확인하고 승인받는다.
+5. **대표 장표 검토**. 선택한 이미지와 공통 규격을 기록한 뒤 표지와 가장 까다로운 본문을 시험한다. 선택본을 포함해 보통 2~3장이면 충분하다. 사진·텍스트·데이터가 다른 장에서 같은 디자인으로 읽히는지 확인하고 승인받는다.
 6. **전체 이미지 검토**. 승인한 스타일을 기준으로 남은 모든 장을 글자까지 포함해 개별 이미지로 생성한다. [검수표](references/quality-checklist.md)로 수정·재검사하고 원본을 순서대로 보여준다. 이미 승인한 산출 형식은 다시 묻지 않는다. 미정이면 이미지로 마칠지, 이미지 PDF로 묶을지, 텍스트 편집형 PPTX가 필요한지 이번 검토에서 함께 확인한다.
 
 ## 진행 제어
@@ -29,7 +37,7 @@ description: "Design Korean strategic presentations, proposals, IR, product pitc
 - 사용자가 직접 지정한 시안 수와 범위를 우선한다. 시안 선택에서 이미 지적한 사항을 다음 생성 요청과 검수 기준에 반영한다. 스타일이 확정되었으면 불필요한 경쟁 시안은 생략한다. 한 장 요청은 중복되는 대표·전체 검토를 합친다. 기존에 승인한 시안이나 수정하지 않은 장을 새로 생성하지 않는다.
 - 단독 `진행`과 `승인`은 현재 검토만 통과한다. 선택 단계에선 추천안을 명확히 표시한다. `전체 진행`, `중간 확인 없이 진행`, `마지막까지 자율 진행`처럼 남은 작업을 명시적으로 위임하면 승인 대기 없이 요청 범위를 마친다. 자율 진행에서도 새 디자인은 네 시안을 실제로 비교하고 선택 이유를 남긴다. 결과 형식이 정해지지 않은 자율 진행은 완성 이미지까지 전달한다. 핵심 증빙이 없으면 주장을 좁히거나 확인이 필요한 부분을 밝힌다.
 - `기획 고도화`는 기획만, `기존 방식`이나 `전략형 PPT 방식`은 합의한 이미지 우선 절차로 해석한다. `전부 별로`는 현재 방향을 재검토하라는 뜻이다. 사용자가 지적한 문제를 다음 시안의 구체적인 수정 조건으로 쓴다.
-- 승인한 기획·문구·참조 이미지·미정 사항을 이어받는다. 사용자에게 긴 내부 작업 기록을 보여주는 대신 이미지를 먼저 보여준다.
+- 긴 작업을 재개하거나 인계할 때 승인한 기획·문구, 기준 이미지와 공통 규격, 최신 피드백, 완료·수정 대상 쪽을 먼저 확인한다. 공통 변경은 이미 만든 장까지 점검한다. 사용자에게 긴 내부 작업 기록을 보여주는 대신 이미지를 먼저 보여준다.
 
 ## 전달
 
@@ -39,6 +47,10 @@ description: "Design Korean strategic presentations, proposals, IR, product pitc
 
 ## 스킬 버전 관리
 
+**V3 · 2026-12-15** — 전 장 개조식과 문장 끝 온점 금지, 글꼴·로고 규격 고정, 실사·데이터 시각화 중심의 기획과 검수
+
+[전략형 PPT 통합 제작 V2 (2026-12-15)](https://github.com/whoseegg/strategic-ppt-deck-builder/tree/fe49719c36e6940815983cc8d394edf928b1f597) — 한글을 포함한 완성 이미지 시안 4종과 선택형 보고 시안, 이미지 PDF와 편집형 PPTX 분리
+
 [전략형 PPT 통합 제작 V1 (2026-08-26)](https://github.com/whoseegg/strategic-ppt-deck-builder/tree/0fc1db7e8dc828911095621f952fa168c8fdf9ff)은 시안 4종 비교와 텍스트 중심 복원을 기본으로 정하기 전의 기준판이다.
 
-스킬의 새 버전을 배포할 때마다 직전 번호를 1씩 올리고 해당 버전을 만든 한국 날짜를 쓴다. 이 문서의 첫 제목과 `agents/openai.yaml`의 `interface.display_name`에 같은 이름을 `전략형 PPT 통합 제작 V번호 (YYYY-MM-DD)` 형식으로 표시한다. 호출 이름과 폴더명은 `build-strategic-ppt-decks`로 유지한다. 스킬 버전과 날짜는 제작하는 장표에 넣지 않는다.
+스킬의 새 버전을 배포할 때마다 직전 번호를 1씩 올리고 해당 버전을 만든 한국 날짜를 쓴다. 이 절에 변경 요약을 추가하고 직전 버전은 해당 커밋으로 연결한다. 이 문서의 첫 제목과 `agents/openai.yaml`의 `interface.display_name`에 같은 이름을 `전략형 PPT 통합 제작 V번호 (YYYY-MM-DD)` 형식으로 표시한다. 호출 이름과 폴더명은 `build-strategic-ppt-decks`로 유지한다. 스킬 버전과 날짜는 제작하는 장표에 넣지 않는다.

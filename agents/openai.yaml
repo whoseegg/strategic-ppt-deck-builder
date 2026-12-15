@@ -1,7 +1,7 @@
 interface:
-  display_name: "전략형 PPT 통합 제작 V2 (2026-12-15)"
-  short_description: "GPT로 한글까지 완성한 장표 시안 4종과 이미지 PDF·편집형 PPT 제작"
-  default_prompt: "$build-strategic-ppt-decks 스킬로 자료를 기획하고 검토 후 한글 문구까지 들어간 대표 장표 이미지 4안을 만들어 주세요. 선택한 방향으로 전체 이미지를 완성해 주세요."
+  display_name: "전략형 PPT 통합 제작 V3 (2026-12-15)"
+  short_description: "개조식 문구와 실사·데이터 시각화를 담은 GPT 이미지 장표와 PDF·편집형 PPT 제작"
+  default_prompt: "$build-strategic-ppt-decks 스킬로 자료를 기획하고 개조식 한글과 실사·시각화를 담은 대표 장표 이미지 4안을 만들어 주세요. 선택 후 글꼴과 로고 크기를 고정해 전체 장표를 완성해 주세요."
   icon_small: "assets/icon.svg"
   icon_large: "assets/icon.svg"
 policy:
